@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Speech bubble shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,36h36v28h-8l-8,8l-8,-8h-12zM40,44h28v2h-28zM40,50h20v2h-20zM40,56h24v2h-24z"/>
+</vector>
